@@ -5,6 +5,11 @@ window.QUIZ_SUBJECTS=[
   "count": 854
  },
  {
+  "subject": "Chemistry",
+  "file": "chemistry.js",
+  "count": 622
+ },
+ {
   "subject": "Physics",
   "file": "physics.js",
   "count": 644
