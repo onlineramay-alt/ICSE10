@@ -2,67 +2,73 @@ window.SA_SUBJECTS=[
  {
   "subject": "Biology",
   "file": "biology.js",
-  "count": 223,
+  "count": 317,
   "by": {
-   "1": 55,
-   "2": 43,
-   "3": 93,
-   "4": 32
-  }
+   "1": 75,
+   "2": 80,
+   "3": 128,
+   "4": 34
+  },
+  "past": 290
  },
  {
   "subject": "Chemistry",
   "file": "chemistry.js",
-  "count": 163,
+  "count": 448,
   "by": {
-   "1": 56,
-   "2": 35,
-   "3": 62,
-   "4": 10
-  }
+   "1": 83,
+   "2": 170,
+   "3": 177,
+   "4": 18
+  },
+  "past": 345
  },
  {
   "subject": "Geography",
   "file": "geography.js",
-  "count": 89,
+  "count": 326,
   "by": {
-   "1": 42,
-   "2": 26,
-   "3": 20,
-   "4": 1
-  }
+   "1": 48,
+   "2": 143,
+   "3": 120,
+   "4": 15
+  },
+  "past": 236
  },
  {
   "subject": "History & Civics",
   "file": "history_civics.js",
-  "count": 205,
+  "count": 373,
   "by": {
    "1": 65,
-   "2": 45,
-   "3": 77,
-   "4": 18
-  }
+   "2": 87,
+   "3": 124,
+   "4": 97
+  },
+  "past": 255
  },
  {
   "subject": "Physical Education",
   "file": "physical_education.js",
-  "count": 48,
+  "count": 59,
   "by": {
    "1": 26,
-   "2": 19,
-   "3": 3,
+   "2": 20,
+   "3": 13,
    "4": 0
-  }
+  },
+  "past": 0
  },
  {
   "subject": "Physics",
   "file": "physics.js",
-  "count": 76,
+  "count": 311,
   "by": {
-   "1": 28,
-   "2": 27,
-   "3": 19,
-   "4": 2
-  }
+   "1": 37,
+   "2": 103,
+   "3": 111,
+   "4": 60
+  },
+  "past": 157
  }
 ];
